@@ -1,0 +1,11 @@
+# Card catalog source.
+# Official developer API (api.clashroyale.com) needs a personal key and
+# mainly returns names/ids/icons. Combat stats below use ClashStrategic/stats,
+# which mirrors in-game numbers (elixir, HP, damage, speed, evolution...).
+
+source_name: ClashStrategic/stats
+source_url: https://cdn.jsdelivr.net/gh/ClashStrategic/stats/data/cards.json
+fallback_url: https://raw.githubusercontent.com/ClashStrategic/stats/main/data/cards.json
+
+# Preferred tournament-level reference for AI state features.
+reference_level: level11

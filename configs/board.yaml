@@ -1,0 +1,27 @@
+# Clash Royale arena grid (community-standard tile model)
+# Origin: bottom-left of OUR side. +x right, +y toward enemy.
+
+width_tiles: 18
+height_tiles: 32
+
+# River occupies the middle rows (inclusive).
+river_y_min: 15
+river_y_max: 16
+
+# Static tower anchors in tile coordinates (approximate centers).
+towers:
+  our_king: {x: 9.0, y: 2.5}
+  our_left: {x: 3.5, y: 6.5}
+  our_right: {x: 14.5, y: 6.5}
+  enemy_king: {x: 9.0, y: 29.5}
+  enemy_left: {x: 3.5, y: 25.5}
+  enemy_right: {x: 14.5, y: 25.5}
+
+# Default arena ROI inside a full gameplay frame (normalized 0~1).
+# Will be calibrated per video source later; this is a starting prior for
+# portrait phone recordings with UI chrome around the arena.
+arena_roi:
+  x0: 0.08
+  y0: 0.12
+  x1: 0.92
+  y1: 0.78

@@ -1,0 +1,26 @@
+# Virtual environments (recreate on each machine)
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets (if you add Clash Royale API keys later)
+.env
+.env.*
+
+# Optional: uncomment if GitHub push is too large
+# videos/*.mp4
+# frames/**
